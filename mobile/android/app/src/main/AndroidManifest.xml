@@ -108,6 +108,15 @@
                 android:resource="@xml/volt_widget_info" />
         </receiver>
 
+        <!-- Exported for one reader, the Hub app, which HubStatusProvider recognises by its signing
+             certificate; a signature permission would not work, as the Hub is signed with another key.
+             It returns the widget's charge line and nothing else. -->
+        <provider
+            android:name=".hub.HubStatusProvider"
+            android:authorities="${applicationId}.hubstatus"
+            android:exported="true"
+            tools:ignore="ExportedContentProvider" />
+
         <provider
             android:name="androidx.core.content.FileProvider"
             android:authorities="${applicationId}.fileprovider"
