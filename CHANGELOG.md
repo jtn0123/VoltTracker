@@ -1,6 +1,178 @@
 # CHANGELOG
 
 
+## v0.66.1 (2026-12-22)
+
+### 🔺 Fix
+
+- **backup**: Stop large encrypted backups from crashing the app
+  ([#244](https://github.com/jtn0123/VoltTracker/pull/244),
+  [`e485483`](https://github.com/jtn0123/VoltTracker/commit/e4854832d1ae99023ed064a54531ce478d6f1354))
+
+- **car**: Send car commands from the car tab instead of refusing them
+  ([#246](https://github.com/jtn0123/VoltTracker/pull/246),
+  [`e9aaa4d`](https://github.com/jtn0123/VoltTracker/commit/e9aaa4dcfacd6b41d0ce53fdaff691ac2e999d33))
+
+- **data**: Keep a damaged history database and tell the owner
+  ([#247](https://github.com/jtn0123/VoltTracker/pull/247),
+  [`440d351`](https://github.com/jtn0123/VoltTracker/commit/440d35148c7297022cb0fc9d6f277e7b5a016cac))
+
+- **diagnostics**: Build the diagnostics share off the ui thread
+  ([#253](https://github.com/jtn0123/VoltTracker/pull/253),
+  [`8ae9477`](https://github.com/jtn0123/VoltTracker/commit/8ae94775c8d25cab754e8702a41d099804faf766))
+
+- **live**: Keep live drive totals whole after the screen was off
+  ([#248](https://github.com/jtn0123/VoltTracker/pull/248),
+  [`ae41d28`](https://github.com/jtn0123/VoltTracker/commit/ae41d2809a4166842caaa945d26629165c03e08d))
+
+- **obd**: End the session when the car sleeps but the adapter stays on
+  ([#245](https://github.com/jtn0123/VoltTracker/pull/245),
+  [`1d0cfc8`](https://github.com/jtn0123/VoltTracker/commit/1d0cfc815419b7393d8674512f0248f4cfe22ab0))
+
+- **service**: Keep the screen responsive during adapter windows
+  ([#250](https://github.com/jtn0123/VoltTracker/pull/250),
+  [`1fb7141`](https://github.com/jtn0123/VoltTracker/commit/1fb7141563394323bc285928c9319ce38df5bcca))
+
+### 🔷 Changed
+
+- **release**: Build the minified release apk before tagging
+  ([#252](https://github.com/jtn0123/VoltTracker/pull/252),
+  [`a44fb8c`](https://github.com/jtn0123/VoltTracker/commit/a44fb8c4f60a047adb3e17ced580a55bd6fb2cfe))
+
+### 🔷 Changed
+
+- **deps**: Bump actions/download-artifact from 8.0.1 to 8.0.2
+  ([#205](https://github.com/jtn0123/VoltTracker/pull/205),
+  [`4ff7b12`](https://github.com/jtn0123/VoltTracker/commit/4ff7b12e4a50975f81b117f4c0d94dd7a68f45bd))
+
+- **deps**: Bump actions/setup-java from 6.0.1 to 6.2.0
+  ([#206](https://github.com/jtn0123/VoltTracker/pull/206),
+  [`02ed7f3`](https://github.com/jtn0123/VoltTracker/commit/02ed7f3ee04ac3aa8d572d48fb4782e81da9fda6))
+
+- **deps**: Bump actions/setup-node from 6.4.0 to 7.1.0
+  ([#186](https://github.com/jtn0123/VoltTracker/pull/186),
+  [`144e248`](https://github.com/jtn0123/VoltTracker/commit/144e248dd5638c1514acfa4d9b91b9fc4257ad71))
+
+- **deps**: Bump agp from 9.4.1 to 9.5.0 in /mobile/android
+  ([#209](https://github.com/jtn0123/VoltTracker/pull/209),
+  [`ce78a2c`](https://github.com/jtn0123/VoltTracker/commit/ce78a2cd0864ba044a97b33c91ca9405d376e577))
+
+- **deps**: Bump android-actions/setup-android from 3.2.2 to 4.0.4
+  ([#177](https://github.com/jtn0123/VoltTracker/pull/177),
+  [`8246a91`](https://github.com/jtn0123/VoltTracker/commit/8246a91a08861527822743b91192f8bc61b99104))
+
+- **deps**: Bump com.diffplug.spotless in /mobile/android
+  ([#188](https://github.com/jtn0123/VoltTracker/pull/188),
+  [`bab93b8`](https://github.com/jtn0123/VoltTracker/commit/bab93b8b62140b7f50d71fe9d54f52069934b043))
+
+- **deps**: Bump com.github.ben-manes.versions from 0.66.0 to 0.67.0 in /mobile/android
+  ([#213](https://github.com/jtn0123/VoltTracker/pull/213),
+  [`6c8ce8e`](https://github.com/jtn0123/VoltTracker/commit/6c8ce8ea14cad62c5a915baae1f30949191330e3))
+
+- **deps**: Bump com.github.ben-manes.versions in /mobile/android
+  ([#201](https://github.com/jtn0123/VoltTracker/pull/201),
+  [`d9fcf39`](https://github.com/jtn0123/VoltTracker/commit/d9fcf393e8378a2daf6590ff560cd6df17e7cfb0))
+
+- **deps**: Bump google/osv-scanner-action/osv-scanner-action
+  ([#187](https://github.com/jtn0123/VoltTracker/pull/187),
+  [`a9ba819`](https://github.com/jtn0123/VoltTracker/commit/a9ba819769401700237ccac4401356a3724a06ee))
+
+- **deps**: Bump gradle-wrapper from 9.8.1 to 9.8.2 in /mobile/android
+  ([#208](https://github.com/jtn0123/VoltTracker/pull/208),
+  [`2eb5f25`](https://github.com/jtn0123/VoltTracker/commit/2eb5f2524941a3868e2d3cbeedc4487fa9330006))
+
+- **deps**: Bump gradle/actions/wrapper-validation from 6.3.0 to 6.4.0
+  ([#176](https://github.com/jtn0123/VoltTracker/pull/176),
+  [`527aae9`](https://github.com/jtn0123/VoltTracker/commit/527aae9cdca9a5dc295efbc61b99c2ea952d9205))
+
+- **deps**: Bump org.jetbrains.kotlin.plugin.compose in /mobile/android
+  ([#190](https://github.com/jtn0123/VoltTracker/pull/190),
+  [`dcd7555`](https://github.com/jtn0123/VoltTracker/commit/dcd75559bfe772d68fd31c274ba0dee3137217e5))
+
+- **deps**: Bump roborazzi from 1.75.0 to 1.76.0 in /mobile/android
+  ([#178](https://github.com/jtn0123/VoltTracker/pull/178),
+  [`8e21a59`](https://github.com/jtn0123/VoltTracker/commit/8e21a59b1375f9152ad1572a4bfa8a5cc7929cee))
+
+- **deps**: Bump roborazzi from 1.76.0 to 1.77.0 in /mobile/android
+  ([#207](https://github.com/jtn0123/VoltTracker/pull/207),
+  [`a40a9a3`](https://github.com/jtn0123/VoltTracker/commit/a40a9a38672109bb9b83317067546207d0458d5a))
+
+- **deps**: Bump the codeql-action group across 1 directory with 2 updates
+  ([#185](https://github.com/jtn0123/VoltTracker/pull/185),
+  [`98a7c2a`](https://github.com/jtn0123/VoltTracker/commit/98a7c2a0e16fbba8cad7d081cd5d5fe923fb8bcc))
+
+- **deps**: Bump the codeql-action group with 2 updates
+  ([#204](https://github.com/jtn0123/VoltTracker/pull/204),
+  [`ebde163`](https://github.com/jtn0123/VoltTracker/commit/ebde1633e4a6e6d2206b8b66f0a102d71a5e9bff))
+
+- **deps**: Clear dashboard-tests npm advisories
+  ([#214](https://github.com/jtn0123/VoltTracker/pull/214),
+  [`3d38a5c`](https://github.com/jtn0123/VoltTracker/commit/3d38a5ce2d188ac7dbd308fec95a1f3e08baa9d4))
+
+- **deps-dev**: Bump @playwright/test in /mobile/android/dashboard-e2e
+  ([#196](https://github.com/jtn0123/VoltTracker/pull/196),
+  [`7f62c40`](https://github.com/jtn0123/VoltTracker/commit/7f62c4026bc54561a66affdfb6b0c392e54ed0d8))
+
+- **deps-dev**: Bump axe-core in /mobile/android/dashboard-e2e
+  ([#182](https://github.com/jtn0123/VoltTracker/pull/182),
+  [`e797a58`](https://github.com/jtn0123/VoltTracker/commit/e797a58c0e5bfbd82e6032c74f87dfc0bdba55e1))
+
+- **deps-dev**: Bump eslint in /mobile/android/dashboard-tests
+  ([#198](https://github.com/jtn0123/VoltTracker/pull/198),
+  [`d3f92bb`](https://github.com/jtn0123/VoltTracker/commit/d3f92bbc73b6ce0872a715141dc0701f6443bee1))
+
+- **deps-dev**: Bump the vitest group across 1 directory with 2 updates
+  ([#197](https://github.com/jtn0123/VoltTracker/pull/197),
+  [`1dd6b3c`](https://github.com/jtn0123/VoltTracker/commit/1dd6b3cb26adbff9c31b73fc19e8405b3e7992bf))
+
+- **deps-dev**: Bump typescript-eslint ([#200](https://github.com/jtn0123/VoltTracker/pull/200),
+  [`a11f8b5`](https://github.com/jtn0123/VoltTracker/commit/a11f8b50536bd718e3da5677864a83aaa12e33b9))
+
+- **deps-dev**: Bump vite in /mobile/android/dashboard-tests
+  ([#195](https://github.com/jtn0123/VoltTracker/pull/195),
+  [`95d494a`](https://github.com/jtn0123/VoltTracker/commit/95d494a60b72306f133196541cd9d8f4d8d6cb9b))
+
+- **deps-dev**: Update the dashboard packages npm audit flags
+  ([#274](https://github.com/jtn0123/VoltTracker/pull/274),
+  [`1edd82c`](https://github.com/jtn0123/VoltTracker/commit/1edd82c9c78992b8b2bab0026795ceeb65b3bd4e))
+
+- **privacy**: Catch 192.168 device endpoints in the privacy scan
+  ([#222](https://github.com/jtn0123/VoltTracker/pull/222),
+  [`9fb635a`](https://github.com/jtn0123/VoltTracker/commit/9fb635a6a3ad2ea093b7ce3cdb1be9a100d19419))
+
+- **privacy**: Check every scanned file for gps coordinates
+  ([#251](https://github.com/jtn0123/VoltTracker/pull/251),
+  [`784034d`](https://github.com/jtn0123/VoltTracker/commit/784034d04ddd8fb7a9ea19a56d400e2d18d4f416))
+
+- **tools**: Point the adb benchmarks at the native launcher and chosen variant
+  ([#218](https://github.com/jtn0123/VoltTracker/pull/218),
+  [`b698ea7`](https://github.com/jtn0123/VoltTracker/commit/b698ea75b75120fdf6eac417fba4eb5644f8923b))
+
+### 🔷 Changed
+
+- **release**: Keep the release deploy key out of the build preflight
+  ([#249](https://github.com/jtn0123/VoltTracker/pull/249),
+  [`dfa99a2`](https://github.com/jtn0123/VoltTracker/commit/dfa99a25abe03a7a486b58404e0bb6c935c1c3ac))
+
+### 🔷 Changed
+
+- **android**: Start the demo service the way the app does
+  ([#221](https://github.com/jtn0123/VoltTracker/pull/221),
+  [`6c1780a`](https://github.com/jtn0123/VoltTracker/commit/6c1780a28cb047a2198098b983e34ffc69a880b7))
+
+- **dashboard**: Clear timers the dashboard schedules after load
+  ([#220](https://github.com/jtn0123/VoltTracker/pull/220),
+  [`b698686`](https://github.com/jtn0123/VoltTracker/commit/b6986868f588a52db5e65bae3d871c9dcc24fb48))
+
+- **smoke**: Start the classic demo after the startup maintenance pass
+  ([#223](https://github.com/jtn0123/VoltTracker/pull/223),
+  [`a372ad8`](https://github.com/jtn0123/VoltTracker/commit/a372ad8d792c9a7f04efcb9594854906e1d0e446))
+
+- **visual**: Compare Trips, Insights, Car and Settings baselines
+  ([#215](https://github.com/jtn0123/VoltTracker/pull/215),
+  [`4bfc93a`](https://github.com/jtn0123/VoltTracker/commit/4bfc93a15d00406804941dc1f2d3b2c3a41b3f76))
+
+
 ## v0.66.0 (2026-10-18)
 
 ### 🔺 Fix
