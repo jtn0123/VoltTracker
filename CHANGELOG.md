@@ -1,6 +1,15 @@
 # CHANGELOG
 
 
+## v0.67.0 (2026-12-23)
+
+### ✳️ New
+
+- **widget**: Share the car's charge with the Hub app
+  ([#273](https://github.com/jtn0123/VoltTracker/pull/273),
+  [`7b7d5a3`](https://github.com/jtn0123/VoltTracker/commit/7b7d5a3a66531429f73d8d8e717f54875c0e02e2))
+
+
 ## v0.66.1 (2026-12-22)
 
 ### 🔺 Fix
