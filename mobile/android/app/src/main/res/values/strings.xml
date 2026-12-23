@@ -245,6 +245,12 @@
     <string name="widget_updated_days">Updated %1$dd ago</string>
     <string name="widget_updated_stale">%1$s (stale)</string>
     <string name="widget_content_description">Volt Tracker: %1$s state of charge, %2$s. %3$s</string>
+
+    <!-- What the Hub app shows for the car (hub/HubStatusProvider). %1$s: the charge, e.g. "82%". -->
+    <string name="hub_status_charge">Battery %1$s</string>
+    <string name="hub_status_charging">Battery %1$s, charging</string>
+    <string name="hub_status_no_charge">No charge reading yet</string>
+
     <string name="update_offer_title">Update available</string>
     <string name="update_offer_message">Volt Tracker %1$s is ready to install.</string>
     <string name="update_offer_install">Install</string>
